@@ -6,13 +6,11 @@ class Solution {
             if(quantities[i]%mid>0){
                 neededStore++;
             }
-        }
-        if(neededStore > n){
+            if(neededStore > n){
             return false;
+            }
         }
-        else{
             return true;
-        }
         
     }
     public int minimizedMaximum(int n, int[] quantities) {
