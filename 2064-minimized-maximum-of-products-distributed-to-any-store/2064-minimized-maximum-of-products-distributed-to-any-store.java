@@ -29,7 +29,6 @@ class Solution {
                 s = mid + 1;
             }
         }
-
         return ans;
     }
 }
