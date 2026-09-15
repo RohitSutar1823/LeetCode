@@ -15,8 +15,13 @@ class Solution {
     }
     public int minimizedMaximum(int n, int[] quantities) {
         int s = 1;
-        Arrays.sort(quantities);
-        int e = quantities[quantities.length-1];
+        int max = -1;;
+        for(int i = 0; i < quantities.length; i++){
+            if(quantities[i] > max){
+                max = quantities[i];
+            }
+        }
+        int e = max;
         int ans = -1;
 
         while(s <= e){
