@@ -15,12 +15,12 @@ class Solution {
     public int romanToInt(String s) {
         int ans = 0;
         for(int i = 0; i<s.length(); i++){
-            char current = s.charAt(i);
-            if(i+1 < s.length() && value(current) < value(s.charAt(i+1))){
-                ans-=value(current);
+            int current = value(s.charAt(i));
+            if(i+1 < s.length() && value(s.charAt(i)) < value(s.charAt(i+1))){
+                ans-=current;
             }
             else{
-                ans+=value(current);
+                ans+=current;
             }
         }
 
