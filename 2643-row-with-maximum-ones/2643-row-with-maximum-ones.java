@@ -7,10 +7,14 @@ class Solution {
 
         for(int i = 0; i<rows; i++){
             int count = 0;
-            for(int j = 0; j<columns; j++){
-                if(mat[i][j] == 1){
-                    count++;
-                }
+            for(int val : mat[i]){
+                count = count + val;
+
+            }
+            if(count == columns){
+                ans[0] = i;
+                ans[1] = count;
+                return ans;
             }
             if(count > maxCount){
                 maxCount  = count;
