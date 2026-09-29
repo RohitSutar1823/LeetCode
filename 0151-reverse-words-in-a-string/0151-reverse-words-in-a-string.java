@@ -8,6 +8,10 @@ class Solution {
                 i--;
             }
 
+            if(i<0){
+                break;
+            }
+
             int j = i;
             while(j>=0 && s.charAt(j) != ' '){
                 j--;
@@ -18,13 +22,10 @@ class Solution {
             while(j>=0 && s.charAt(j) == ' '){
                 j--;
             }
-
-            if(j<0){
-                break;
+            if(j>=0){
+                ans.append(' ');
             }
-
-            ans.append(' ');
-
+            
             i = j;
         }
 
