@@ -1,25 +1,41 @@
 class Solution {
     public void moveZeroes(int[] nums) {
-        ArrayList<Integer> ans = new ArrayList<>();
         int n = nums.length;
         int zeroNo = 0;
         for(int i = 0; i<n; i++){
             if(nums[i] == 0){
-                zeroNo++;
+                for(int j = i; j<n-1; j++){
+                    nums[j] = nums[j+1];
+                }
+                nums[n-1] = 0;
             }
-            else{
-                ans.add(nums[i]);
-            }
-        }
-
-        while(zeroNo > 0){
-            ans.add(0);
-            zeroNo--;
         }
 
         for(int i = 0; i<n; i++){
-            int val = ans.get(i);
-            nums[i] = val;
+            if(nums[i] == 0){
+                for(int j = i; j<n-1; j++){
+                    nums[j] = nums[j+1];
+                }
+                nums[n-1] = 0;
+            }
+        }
+
+        for(int i = 0; i<n; i++){
+            if(nums[i] == 0){
+                for(int j = i; j<n-1; j++){
+                    nums[j] = nums[j+1];
+                }
+                nums[n-1] = 0;
+            }
+        }
+
+        for(int i = 0; i<n; i++){
+            if(nums[i] == 0){
+                for(int j = i; j<n-1; j++){
+                    nums[j] = nums[j+1];
+                }
+                nums[n-1] = 0;
+            }
         }
     }
 }
