@@ -1,40 +1,13 @@
 class Solution {
     public void moveZeroes(int[] nums) {
         int n = nums.length;
-        int zeroNo = 0;
+        int j = 0;
         for(int i = 0; i<n; i++){
-            if(nums[i] == 0){
-                for(int j = i; j<n-1; j++){
-                    nums[j] = nums[j+1];
-                }
-                nums[n-1] = 0;
-            }
-        }
-
-        for(int i = 0; i<n; i++){
-            if(nums[i] == 0){
-                for(int j = i; j<n-1; j++){
-                    nums[j] = nums[j+1];
-                }
-                nums[n-1] = 0;
-            }
-        }
-
-        for(int i = 0; i<n; i++){
-            if(nums[i] == 0){
-                for(int j = i; j<n-1; j++){
-                    nums[j] = nums[j+1];
-                }
-                nums[n-1] = 0;
-            }
-        }
-
-        for(int i = 0; i<n; i++){
-            if(nums[i] == 0){
-                for(int j = i; j<n-1; j++){
-                    nums[j] = nums[j+1];
-                }
-                nums[n-1] = 0;
+            if(nums[i] != 0){
+                int temp = nums[j];
+                nums[j] = nums[i];
+                nums[i] = temp;
+                j++;
             }
         }
     }
