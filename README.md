@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/RohitSutar1823/LeetCode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/RohitSutar1823/LeetCode/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/RohitSutar1823/LeetCode/tree/master/0069-sqrtx) |
+| [0172-factorial-trailing-zeroes](https://github.com/RohitSutar1823/LeetCode/tree/master/0172-factorial-trailing-zeroes) |
 | [0367-valid-perfect-square](https://github.com/RohitSutar1823/LeetCode/tree/master/0367-valid-perfect-square) |
 ## Newton's Method
 |  |
