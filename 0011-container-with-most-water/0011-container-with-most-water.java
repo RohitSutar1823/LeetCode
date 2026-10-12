@@ -4,7 +4,7 @@ class Solution {
         int right = height.length - 1;
         int ans = 0;
 
-        while(left <= right){
+        while(left < right){
             int area = (right-left)*Math.min(height[left], height[right]);
             ans = Math.max(ans, area);
             if(height[left] < height[right]){
