@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0172-factorial-trailing-zeroes](https://github.com/RohitSutar1823/LeetCode/tree/master/0172-factorial-trailing-zeroes) |
 | [0367-valid-perfect-square](https://github.com/RohitSutar1823/LeetCode/tree/master/0367-valid-perfect-square) |
 | [0509-fibonacci-number](https://github.com/RohitSutar1823/LeetCode/tree/master/0509-fibonacci-number) |
+| [3723-maximize-sum-of-squares-of-digits](https://github.com/RohitSutar1823/LeetCode/tree/master/3723-maximize-sum-of-squares-of-digits) |
 ## Newton's Method
 |  |
 | ------- |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/RohitSutar1823/LeetCode/tree/master/0011-container-with-most-water) |
 | [0410-split-array-largest-sum](https://github.com/RohitSutar1823/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/RohitSutar1823/LeetCode/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
+| [3723-maximize-sum-of-squares-of-digits](https://github.com/RohitSutar1823/LeetCode/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/RohitSutar1823/LeetCode/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Prefix Sum
 |  |
