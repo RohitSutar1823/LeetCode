@@ -13,7 +13,7 @@ class Solution {
             }
         }
 
-        for(int i = smaller; i<equal+smaller; i++){
+        for(int i = smaller; i<smaller+equal; i++){
             ans.add(i);
         }
 
