@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0172-factorial-trailing-zeroes](https://github.com/RohitSutar1823/LeetCode/tree/master/0172-factorial-trailing-zeroes) |
 | [0367-valid-perfect-square](https://github.com/RohitSutar1823/LeetCode/tree/master/0367-valid-perfect-square) |
 | [0509-fibonacci-number](https://github.com/RohitSutar1823/LeetCode/tree/master/0509-fibonacci-number) |
+| [1486-xor-operation-in-an-array](https://github.com/RohitSutar1823/LeetCode/tree/master/1486-xor-operation-in-an-array) |
 | [2235-add-two-integers](https://github.com/RohitSutar1823/LeetCode/tree/master/2235-add-two-integers) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/RohitSutar1823/LeetCode/tree/master/3723-maximize-sum-of-squares-of-digits) |
 ## Newton's Method
@@ -203,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/RohitSutar1823/LeetCode/tree/master/0078-subsets) |
 | [0832-flipping-an-image](https://github.com/RohitSutar1823/LeetCode/tree/master/0832-flipping-an-image) |
+| [1486-xor-operation-in-an-array](https://github.com/RohitSutar1823/LeetCode/tree/master/1486-xor-operation-in-an-array) |
 ## Simulation
 |  |
 | ------- |
