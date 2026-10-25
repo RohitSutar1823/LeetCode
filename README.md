@@ -142,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/RohitSutar1823/LeetCode/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/RohitSutar1823/LeetCode/tree/master/0069-sqrtx) |
 | [0172-factorial-trailing-zeroes](https://github.com/RohitSutar1823/LeetCode/tree/master/0172-factorial-trailing-zeroes) |
+| [0231-power-of-two](https://github.com/RohitSutar1823/LeetCode/tree/master/0231-power-of-two) |
 | [0367-valid-perfect-square](https://github.com/RohitSutar1823/LeetCode/tree/master/0367-valid-perfect-square) |
 | [0509-fibonacci-number](https://github.com/RohitSutar1823/LeetCode/tree/master/0509-fibonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/RohitSutar1823/LeetCode/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/RohitSutar1823/LeetCode/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/RohitSutar1823/LeetCode/tree/master/0509-fibonacci-number) |
 | [3483-unique-3-digit-even-numbers](https://github.com/RohitSutar1823/LeetCode/tree/master/3483-unique-3-digit-even-numbers) |
 ## Enumeration
@@ -205,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/RohitSutar1823/LeetCode/tree/master/0078-subsets) |
+| [0231-power-of-two](https://github.com/RohitSutar1823/LeetCode/tree/master/0231-power-of-two) |
 | [0832-flipping-an-image](https://github.com/RohitSutar1823/LeetCode/tree/master/0832-flipping-an-image) |
 | [1486-xor-operation-in-an-array](https://github.com/RohitSutar1823/LeetCode/tree/master/1486-xor-operation-in-an-array) |
 ## Simulation
