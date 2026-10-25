@@ -1,22 +1,21 @@
 class Solution {
     public int[] pivotArray(int[] nums, int pivot) {
-        int[] ans = new int[nums.length];
         int n = nums.length;
-        int index = 0;
-        for(int i = 0; i<n; i++){
+        int[] ans = new int[n];
+        int left = 0;
+        int right = n-1;
+
+        for(int i = 0,j=n-1; i<n; i++,j--){
             if(nums[i]<pivot){
-                ans[index++] = nums[i];
+                ans[left++] = nums[i];
+            }
+            if(nums[j]>pivot){
+                ans[right--] = nums[j];
             }
         }
-        for(int i = 0; i<n; i++){
-            if(nums[i] == pivot){
-                ans[index++] = nums[i];
-            }
-        }
-        for(int i = 0; i<n; i++){
-            if(nums[i]>pivot){
-                ans[index++] = nums[i];
-            }
+
+        while(left<=right){
+            ans[left++] = pivot;
         }
 
         return ans;
