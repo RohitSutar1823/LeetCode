@@ -16,10 +16,7 @@ class Solution {
 
         for(int i = 0; i<m; i++){
             for(int j = 0; j<n; j++){
-                if(row[i] == true){
-                    matrix[i][j] = 0;
-                }
-                if(column[j] == true){
+                if(row[i] == true || column[j] == true){
                     matrix[i][j] = 0;
                 }
             }
