@@ -1,30 +1,17 @@
 class Solution {
     public boolean canJump(int[] nums) {
         int n = nums.length;
-        if(n == 1){
-            return true;
-        }
-        int num = nums[0];
+        int maxReach = 0;
         for(int i = 0; i<n; i++){
-            int required = n-1-i;
-            if(num >= required){
-                return true;
-            }
-            if(nums[i] > num){
-                num = nums[i];
-            }
-            if(num == 0){
+            if(i > maxReach){
                 return false;
             }
-            num--;
-
+            maxReach = Math.max(maxReach, i+nums[i]);
+            if(maxReach >= n-1){
+                return true;
+            }
         }
 
-        if(num>=0){
-            return true;
-        }
-
-        return false;
-
+        return true;
     }
 }
