@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/RohitSutar1823/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/RohitSutar1823/LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/RohitSutar1823/LeetCode/tree/master/0035-search-insert-position) |
+| [0055-jump-game](https://github.com/RohitSutar1823/LeetCode/tree/master/0055-jump-game) |
 | [0073-set-matrix-zeroes](https://github.com/RohitSutar1823/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/RohitSutar1823/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/RohitSutar1823/LeetCode/tree/master/0078-subsets) |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/RohitSutar1823/LeetCode/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/RohitSutar1823/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0392-is-subsequence](https://github.com/RohitSutar1823/LeetCode/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/RohitSutar1823/LeetCode/tree/master/0410-split-array-largest-sum) |
@@ -168,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/RohitSutar1823/LeetCode/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/RohitSutar1823/LeetCode/tree/master/0055-jump-game) |
 | [0410-split-array-largest-sum](https://github.com/RohitSutar1823/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/RohitSutar1823/LeetCode/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/RohitSutar1823/LeetCode/tree/master/3723-maximize-sum-of-squares-of-digits) |
