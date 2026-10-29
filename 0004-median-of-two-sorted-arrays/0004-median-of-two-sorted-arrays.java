@@ -24,7 +24,7 @@ class Solution {
                     return Math.max(left1, left2);
                 }
                 else{
-                    return (double)(Math.max(left1, left2)+Math.min(right1, right2))/2.0;
+                    return ((double)Math.max(left1, left2)+Math.min(right1, right2))/2.0;
                 }
             }
             else if(left1>right2){
