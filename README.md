@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/RohitSutar1823/LeetCode/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/RohitSutar1823/LeetCode/tree/master/0567-permutation-in-string) |
 | [0832-flipping-an-image](https://github.com/RohitSutar1823/LeetCode/tree/master/0832-flipping-an-image) |
+| [0844-backspace-string-compare](https://github.com/RohitSutar1823/LeetCode/tree/master/0844-backspace-string-compare) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/RohitSutar1823/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/RohitSutar1823/LeetCode/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Sliding Window
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/RohitSutar1823/LeetCode/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/RohitSutar1823/LeetCode/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/RohitSutar1823/LeetCode/tree/master/0567-permutation-in-string) |
+| [0844-backspace-string-compare](https://github.com/RohitSutar1823/LeetCode/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/RohitSutar1823/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/RohitSutar1823/LeetCode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Ternary Search
@@ -238,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0832-flipping-an-image](https://github.com/RohitSutar1823/LeetCode/tree/master/0832-flipping-an-image) |
+| [0844-backspace-string-compare](https://github.com/RohitSutar1823/LeetCode/tree/master/0844-backspace-string-compare) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/RohitSutar1823/LeetCode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1920-build-array-from-permutation](https://github.com/RohitSutar1823/LeetCode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/RohitSutar1823/LeetCode/tree/master/1929-concatenation-of-array) |
@@ -246,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/RohitSutar1823/LeetCode/tree/master/0496-next-greater-element-i) |
+| [0844-backspace-string-compare](https://github.com/RohitSutar1823/LeetCode/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/RohitSutar1823/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/RohitSutar1823/LeetCode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Counting
