@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/RohitSutar1823/LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/RohitSutar1823/LeetCode/tree/master/0035-search-insert-position) |
 | [0040-combination-sum-ii](https://github.com/RohitSutar1823/LeetCode/tree/master/0040-combination-sum-ii) |
+| [0046-permutations](https://github.com/RohitSutar1823/LeetCode/tree/master/0046-permutations) |
 | [0055-jump-game](https://github.com/RohitSutar1823/LeetCode/tree/master/0055-jump-game) |
 | [0073-set-matrix-zeroes](https://github.com/RohitSutar1823/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/RohitSutar1823/LeetCode/tree/master/0074-search-a-2d-matrix) |
@@ -280,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0040-combination-sum-ii](https://github.com/RohitSutar1823/LeetCode/tree/master/0040-combination-sum-ii) |
+| [0046-permutations](https://github.com/RohitSutar1823/LeetCode/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/RohitSutar1823/LeetCode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/RohitSutar1823/LeetCode/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/RohitSutar1823/LeetCode/tree/master/0216-combination-sum-iii) |
