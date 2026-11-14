@@ -7,7 +7,7 @@ class Solution {
             int sum = 0;
             for(int j = i; j<n && j-i+1<=r; j++){
                 sum = sum + nums.get(j);
-                if(j-i+1>=l && j-i+1<=r && sum>0){
+                if(j-i+1>=l && sum>0){
                     ans = Math.min(ans, sum);
                 }
             }
