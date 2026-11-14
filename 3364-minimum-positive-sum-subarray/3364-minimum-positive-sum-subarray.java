@@ -5,10 +5,9 @@ class Solution {
 
         for(int i = 0; i<n; i++){
             int sum = 0;
-            for(int j = i; j<n && (j-i+1)<=r; j++){
+            for(int j = i; j<n ; j++){
                 sum = sum + nums.get(j);
-                int len = j-i+1;
-                if(len>=l && len<=r && sum>0){
+                if(j-i+1>=l && j-i+1<=r && sum>0){
                     ans = Math.min(ans, sum);
                 }
             }
