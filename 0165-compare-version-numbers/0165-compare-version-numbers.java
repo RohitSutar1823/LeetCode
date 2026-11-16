@@ -18,9 +18,7 @@ class Solution {
           
         }
 
-        int i = 0;
-
-        while(i < n){
+        for(int i = 0; i<n; i++){
 
             if(arr1[i] > arr2[i]){
                 return 1;
@@ -29,8 +27,6 @@ class Solution {
             if(arr1[i] < arr2[i]){
                 return -1;
             }
-
-            i++;
         }
 
         return 0;
