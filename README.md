@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/RohitSutar1823/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/RohitSutar1823/LeetCode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2187-minimum-time-to-complete-trips](https://github.com/RohitSutar1823/LeetCode/tree/master/2187-minimum-time-to-complete-trips) |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/RohitSutar1823/LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2643-row-with-maximum-ones](https://github.com/RohitSutar1823/LeetCode/tree/master/2643-row-with-maximum-ones) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/RohitSutar1823/LeetCode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/RohitSutar1823/LeetCode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/RohitSutar1823/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1552-magnetic-force-between-two-balls](https://github.com/RohitSutar1823/LeetCode/tree/master/1552-magnetic-force-between-two-balls) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/RohitSutar1823/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/RohitSutar1823/LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/RohitSutar1823/LeetCode/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Two Pointers
 |  |
@@ -204,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/RohitSutar1823/LeetCode/tree/master/0055-jump-game) |
 | [0410-split-array-largest-sum](https://github.com/RohitSutar1823/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/RohitSutar1823/LeetCode/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/RohitSutar1823/LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/RohitSutar1823/LeetCode/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/RohitSutar1823/LeetCode/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Prefix Sum
