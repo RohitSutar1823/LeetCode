@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/RohitSutar1823/LeetCode/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/RohitSutar1823/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/RohitSutar1823/LeetCode/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/RohitSutar1823/LeetCode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/RohitSutar1823/LeetCode/tree/master/0018-4sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/RohitSutar1823/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/RohitSutar1823/LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/RohitSutar1823/LeetCode/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/RohitSutar1823/LeetCode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/RohitSutar1823/LeetCode/tree/master/0018-4sum) |
 | [0169-majority-element](https://github.com/RohitSutar1823/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/RohitSutar1823/LeetCode/tree/master/0217-contains-duplicate) |
@@ -134,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/RohitSutar1823/LeetCode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/RohitSutar1823/LeetCode/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/RohitSutar1823/LeetCode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/RohitSutar1823/LeetCode/tree/master/0018-4sum) |
 | [0151-reverse-words-in-a-string](https://github.com/RohitSutar1823/LeetCode/tree/master/0151-reverse-words-in-a-string) |
 | [0165-compare-version-numbers](https://github.com/RohitSutar1823/LeetCode/tree/master/0165-compare-version-numbers) |
