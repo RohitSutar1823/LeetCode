@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/RohitSutar1823/LeetCode/tree/master/0036-valid-sudoku) |
 | [0040-combination-sum-ii](https://github.com/RohitSutar1823/LeetCode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/RohitSutar1823/LeetCode/tree/master/0046-permutations) |
+| [0049-group-anagrams](https://github.com/RohitSutar1823/LeetCode/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/RohitSutar1823/LeetCode/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/RohitSutar1823/LeetCode/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/RohitSutar1823/LeetCode/tree/master/0073-set-matrix-zeroes) |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/RohitSutar1823/LeetCode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/RohitSutar1823/LeetCode/tree/master/0013-roman-to-integer) |
 | [0036-valid-sudoku](https://github.com/RohitSutar1823/LeetCode/tree/master/0036-valid-sudoku) |
+| [0049-group-anagrams](https://github.com/RohitSutar1823/LeetCode/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/RohitSutar1823/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/RohitSutar1823/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/RohitSutar1823/LeetCode/tree/master/0217-contains-duplicate) |
@@ -126,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/RohitSutar1823/LeetCode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/RohitSutar1823/LeetCode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/RohitSutar1823/LeetCode/tree/master/0018-4sum) |
+| [0049-group-anagrams](https://github.com/RohitSutar1823/LeetCode/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/RohitSutar1823/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/RohitSutar1823/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/RohitSutar1823/LeetCode/tree/master/0242-valid-anagram) |
@@ -167,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/RohitSutar1823/LeetCode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/RohitSutar1823/LeetCode/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/RohitSutar1823/LeetCode/tree/master/0014-longest-common-prefix) |
+| [0049-group-anagrams](https://github.com/RohitSutar1823/LeetCode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/RohitSutar1823/LeetCode/tree/master/0058-length-of-last-word) |
 | [0151-reverse-words-in-a-string](https://github.com/RohitSutar1823/LeetCode/tree/master/0151-reverse-words-in-a-string) |
 | [0165-compare-version-numbers](https://github.com/RohitSutar1823/LeetCode/tree/master/0165-compare-version-numbers) |
