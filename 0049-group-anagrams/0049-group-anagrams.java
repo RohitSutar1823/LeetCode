@@ -14,6 +14,6 @@ class Solution {
             map.get(key).add(s);
         }
 
-        return new ArrayList<List<String>>(map.values());
+        return new ArrayList<>(map.values());
     }
 }
