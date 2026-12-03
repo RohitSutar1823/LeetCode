@@ -1,7 +1,7 @@
 class Solution {
     static boolean isSafeToPlace(char[][] board, int n, int rowIndex, int colIndex){
         int row = rowIndex;
-        int col = colIndex;
+        int col = colIndex-1;
         while(col>=0){
             if(board[row][col] == 'Q'){
                 return false;
@@ -9,8 +9,8 @@ class Solution {
             col--;
         }
 
-        row = rowIndex;
-        col = colIndex;
+        row = rowIndex-1;
+        col = colIndex-1;
 
         while(row>=0 && col>=0){
             if(board[row][col] == 'Q'){
@@ -19,8 +19,8 @@ class Solution {
             row--;
             col--;
         }
-        row = rowIndex;
-        col = colIndex;  
+        row = rowIndex+1;
+        col = colIndex-1;  
 
         while(row<n && col>=0){
             if(board[row][col] == 'Q'){
