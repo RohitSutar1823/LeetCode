@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/RohitSutar1823/LeetCode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/RohitSutar1823/LeetCode/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/RohitSutar1823/LeetCode/tree/master/0049-group-anagrams) |
+| [0051-n-queens](https://github.com/RohitSutar1823/LeetCode/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/RohitSutar1823/LeetCode/tree/master/0055-jump-game) |
 | [0059-spiral-matrix-ii](https://github.com/RohitSutar1823/LeetCode/tree/master/0059-spiral-matrix-ii) |
 | [0064-minimum-path-sum](https://github.com/RohitSutar1823/LeetCode/tree/master/0064-minimum-path-sum) |
@@ -329,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/RohitSutar1823/LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0040-combination-sum-ii](https://github.com/RohitSutar1823/LeetCode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/RohitSutar1823/LeetCode/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/RohitSutar1823/LeetCode/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/RohitSutar1823/LeetCode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/RohitSutar1823/LeetCode/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/RohitSutar1823/LeetCode/tree/master/0216-combination-sum-iii) |
@@ -336,4 +338,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/RohitSutar1823/LeetCode/tree/master/0496-next-greater-element-i) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/RohitSutar1823/LeetCode/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
