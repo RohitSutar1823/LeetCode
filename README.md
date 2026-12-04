@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/RohitSutar1823/LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/RohitSutar1823/LeetCode/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/RohitSutar1823/LeetCode/tree/master/0036-valid-sudoku) |
+| [0037-sudoku-solver](https://github.com/RohitSutar1823/LeetCode/tree/master/0037-sudoku-solver) |
 | [0040-combination-sum-ii](https://github.com/RohitSutar1823/LeetCode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/RohitSutar1823/LeetCode/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/RohitSutar1823/LeetCode/tree/master/0049-group-anagrams) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/RohitSutar1823/LeetCode/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/RohitSutar1823/LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0036-valid-sudoku](https://github.com/RohitSutar1823/LeetCode/tree/master/0036-valid-sudoku) |
+| [0037-sudoku-solver](https://github.com/RohitSutar1823/LeetCode/tree/master/0037-sudoku-solver) |
 | [0049-group-anagrams](https://github.com/RohitSutar1823/LeetCode/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/RohitSutar1823/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/RohitSutar1823/LeetCode/tree/master/0169-majority-element) |
@@ -260,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/RohitSutar1823/LeetCode/tree/master/0036-valid-sudoku) |
+| [0037-sudoku-solver](https://github.com/RohitSutar1823/LeetCode/tree/master/0037-sudoku-solver) |
 | [0059-spiral-matrix-ii](https://github.com/RohitSutar1823/LeetCode/tree/master/0059-spiral-matrix-ii) |
 | [0064-minimum-path-sum](https://github.com/RohitSutar1823/LeetCode/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/RohitSutar1823/LeetCode/tree/master/0073-set-matrix-zeroes) |
@@ -328,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/RohitSutar1823/LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0037-sudoku-solver](https://github.com/RohitSutar1823/LeetCode/tree/master/0037-sudoku-solver) |
 | [0040-combination-sum-ii](https://github.com/RohitSutar1823/LeetCode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/RohitSutar1823/LeetCode/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/RohitSutar1823/LeetCode/tree/master/0051-n-queens) |
@@ -341,5 +345,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Algorithm X
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/RohitSutar1823/LeetCode/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/RohitSutar1823/LeetCode/tree/master/0051-n-queens) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/RohitSutar1823/LeetCode/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
