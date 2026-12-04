@@ -12,6 +12,7 @@ class Solution {
 
         return false;
     }
+
     static boolean isSafeToPlace(char[][] board, char charValue, int rowIndex, int colIndex){
         for(int col = 0; col<9; col++){
             if(board[rowIndex][col] == charValue){
@@ -41,6 +42,7 @@ class Solution {
         return true;
 
     }
+
     static boolean solveSudokuHelper(char[][] board){
         int[] emptyCell = new int[2];
         if(!isEmptyCell(board, emptyCell)){
@@ -65,6 +67,7 @@ class Solution {
 
         return false;
     }
+    
     public void solveSudoku(char[][] board) {
         solveSudokuHelper(board);
     }
