@@ -1,45 +1,62 @@
 class Solution {
-    public int[] sortArray(int[] nums) {
-        mergeSort(nums, 0, nums.length - 1);
-        return nums;
-    }
+    static void merge(int[] arr, int s, int e, int mid){
+        int leftArrLen = mid-s+1;
+        int rightArrLen = e-mid; 
+        int[] leftArr = new int[leftArrLen];
+        int[] rightArr = new int[rightArrLen];
 
-    private void mergeSort(int[] arr, int start, int end) {
-        if (start >= end) {
-            return;
+        int k = s;
+        for(int i = 0; i<leftArrLen; i++){
+            leftArr[i] = arr[k];
+            k++;
+        }
+        k = mid+1;
+        for(int j = 0; j<rightArrLen; j++){
+            rightArr[j] = arr[k];
+            k++;
         }
 
-        int mid = start + (end - start) / 2;
-        mergeSort(arr, start, mid);
-        mergeSort(arr, mid + 1, end);
-        merge(arr, start, mid, end);
-    }
-
-    private void merge(int[] arr, int start, int mid, int end) {
-        int[] left = new int[mid - start + 1];
-        int[] right = new int[end - mid];
-
-        System.arraycopy(arr, start, left, 0, left.length);
-        System.arraycopy(arr, mid + 1, right, 0, right.length);
-
-        int leftIndex = 0;
-        int rightIndex = 0;
-        int index = start;
-
-        while (leftIndex < left.length && rightIndex < right.length) {
-            if (left[leftIndex] <= right[rightIndex]) {
-                arr[index++] = left[leftIndex++];
-            } else {
-                arr[index++] = right[rightIndex++];
+        int i = 0;
+        int j = 0;
+        k = s;
+        while(i<leftArrLen && j<rightArrLen){
+            if(leftArr[i] < rightArr[j]){
+                arr[k] = leftArr[i];
+                i++;
+                k++;
+            }
+            else{
+                arr[k] = rightArr[j];
+                j++;
+                k++;
             }
         }
 
-        while (leftIndex < left.length) {
-            arr[index++] = left[leftIndex++];
+        while(i<leftArrLen){
+            arr[k] = leftArr[i];
+            i++;
+            k++;
         }
 
-        while (rightIndex < right.length) {
-            arr[index++] = right[rightIndex++];
+        while(j<rightArrLen){
+            arr[k] = rightArr[j];
+            j++;
+            k++;
         }
+
+    }
+    static void mergeSort(int[] nums, int s, int e){
+        if(s >= e){
+            return ;
+        }
+
+        int mid = s + (e-s)/2;
+        mergeSort(nums, s, mid);
+        mergeSort(nums, mid+1, e);
+        merge(nums, s, e, mid);
+    }
+    public int[] sortArray(int[] nums) {
+        mergeSort(nums, 0, nums.length-1);
+        return nums;
     }
 }
