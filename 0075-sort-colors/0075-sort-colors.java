@@ -2,7 +2,7 @@ class Solution {
     static int partition(int[] nums, int s, int e){
         int count = 0;
         for(int i = s+1; i<=e; i++){
-            if(nums[i]<nums[s]){
+            if(nums[i]<=nums[s]){
                 count++;
             }
         }
@@ -15,19 +15,22 @@ class Solution {
         int i = s;
         int j = e;
         while(i<pivotIndex && j>pivotIndex){
-            while(i<pivotIndex && nums[i]<nums[pivotIndex]){
+            while(i<pivotIndex && nums[i]<=nums[pivotIndex]){
                 i++;
             }
             
-            while(j>pivotIndex && nums[j]>=nums[pivotIndex]){
+            while(j>pivotIndex && nums[j]>nums[pivotIndex]){
                 j--;
             }
+            if(i<pivotIndex && j>pivotIndex){
 
-            temp = nums[j];
-            nums[j] = nums[i];
-            nums[i] = temp;
-            i++;
-            j--;
+            
+                temp = nums[j];
+                nums[j] = nums[i];
+                nums[i] = temp;
+                i++;
+                j--;
+            }
         }
 
         return pivotIndex;
