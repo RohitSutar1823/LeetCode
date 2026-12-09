@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/RohitSutar1823/LeetCode/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/RohitSutar1823/LeetCode/tree/master/0037-sudoku-solver) |
 | [0040-combination-sum-ii](https://github.com/RohitSutar1823/LeetCode/tree/master/0040-combination-sum-ii) |
+| [0045-jump-game-ii](https://github.com/RohitSutar1823/LeetCode/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/RohitSutar1823/LeetCode/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/RohitSutar1823/LeetCode/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/RohitSutar1823/LeetCode/tree/master/0051-n-queens) |
@@ -229,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/RohitSutar1823/LeetCode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/RohitSutar1823/LeetCode/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/RohitSutar1823/LeetCode/tree/master/0064-minimum-path-sum) |
 | [0118-pascals-triangle](https://github.com/RohitSutar1823/LeetCode/tree/master/0118-pascals-triangle) |
@@ -240,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/RohitSutar1823/LeetCode/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/RohitSutar1823/LeetCode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/RohitSutar1823/LeetCode/tree/master/0055-jump-game) |
 | [0410-split-array-largest-sum](https://github.com/RohitSutar1823/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/RohitSutar1823/LeetCode/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
