@@ -9,6 +9,7 @@ class Solution {
 
         for(int i = 0; i<operations.length; i++){
             int index = map.get(operations[i][0]);
+            map.remove(nums[index]);
             nums[index] = operations[i][1];
             map.put(operations[i][1], index);
         }
