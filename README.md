@@ -219,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/RohitSutar1823/LeetCode/tree/master/0069-sqrtx) |
 | [0172-factorial-trailing-zeroes](https://github.com/RohitSutar1823/LeetCode/tree/master/0172-factorial-trailing-zeroes) |
 | [0231-power-of-two](https://github.com/RohitSutar1823/LeetCode/tree/master/0231-power-of-two) |
+| [0263-ugly-number](https://github.com/RohitSutar1823/LeetCode/tree/master/0263-ugly-number) |
 | [0367-valid-perfect-square](https://github.com/RohitSutar1823/LeetCode/tree/master/0367-valid-perfect-square) |
 | [0412-fizz-buzz](https://github.com/RohitSutar1823/LeetCode/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/RohitSutar1823/LeetCode/tree/master/0509-fibonacci-number) |
