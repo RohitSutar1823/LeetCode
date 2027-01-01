@@ -5,16 +5,20 @@ class Solution {
         long thirdMax = Long.MIN_VALUE;
 
         for(int num : nums){
+            if(num==firstMax || num==secondMax || num==thirdMax){
+                continue;
+            }
+            
             if(num > firstMax){
                 thirdMax = secondMax;
                 secondMax = firstMax;
                 firstMax = num;
             }
-            else if(num > secondMax && num!= firstMax){
+            else if(num > secondMax){
                 thirdMax = secondMax;
                 secondMax = num;
             }
-            else if(num > thirdMax && num!=firstMax && num!=secondMax){
+            else if(num > thirdMax){
                 thirdMax = num;
             }
         }
